@@ -1,0 +1,21 @@
+Эта директория предназначена для статических файлов (изображения, иконки и т.д.)
+
+Рекомендуемая структура:
+/public
+  /images
+    /portfolio
+      - nivaki.jpg
+      - frank.jpg
+      - gazgolder.jpg
+    /products
+      - windbreaker-1.jpg
+      - windbreaker-2.jpg
+      - vest-1.jpg
+      - etc.
+  /icons
+    - logo.svg
+    - favicon.ico
+
+Все файлы в этой директории доступны по корневому URL:
+Например: /images/portfolio/nivaki.jpg
+
